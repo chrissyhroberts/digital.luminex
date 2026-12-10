@@ -3,7 +3,9 @@
 A system for using luminex data files with a digital elisa approach. 
 
 
-* Requires [https://cran.r-project.org/web/packages/lxb/lxb.pdf](https://cran.r-project.org/web/packages/lxb/lxb.pdf)
+* Requires an R package called lxb, which handles the raw Luminex bead data format *.lxb
+* It looks like lxb is no longer maintained, but a copy can be found in the cran archive
+[LXB Archive](https://cran.r-project.org/src/contrib/Archive/lxb/)
 
 
 Do you know which of these beads you've used?   
